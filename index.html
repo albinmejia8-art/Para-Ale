@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Neon Garden - San Valentín</title>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;600&family=Pacifico&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="inicio" class="pantalla-completa">
+        <div class="contenido-centro">
+            <h1 class="titulo-neon">Todo con tal de ganar una hermosa
+                 sonrisa de una hermosa carita</h1>
+            <button id="btn-comenzar" class="btn-neon">
+                <span>Presiona si aceptarias ser mi san valentin</span>
+                <div class="liquido"></div>
+            </button>
+        </div>
+    </div>
+
+    <div id="jardin"></div>
+
+    <div id="carta-mensaje" class="glass-card oculto">
+        <div class="contenido-carta">
+            <h2 class="texto-script">para Ale.</h2>
+            <h3 class="texto-moderno">con mucho amor Albin.</h3>
+            <p class="dedicatoria">
+                Sabias que tu y tus ojitos.<br>
+son lo mas hermoso que e visto porque tus ojos hermosos como el reflejo de una noche estrellada y tu lo mas lindo y hermoso como el atardecer que hacen destacar a tus ojitos que me hipnotizan y amaria de fondo de pantalla jsjsjs
+            </p>
+            <div class="acciones">
+                <button onclick="generarQR()" class="btn-icon"><i class="fas fa-qrcode"></i> Compartir</button>
+                <button onclick="reiniciar()" class="btn-icon"><i class="fas fa-redo"></i> Repetir</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal-qr" class="modal oculto">
+        <div class="modal-content">
+            <span class="cerrar" onclick="cerrarQR()">&times;</span>
+            <h3>Comparte este momento</h3>
+            <div id="qrcode"></div>
+            <p>Escanea para ver en tu móvil</p>
+        </div>
+    </div>
+
+    <div class="controles-audio">
+        <button id="btn-audio" class="btn-icon-small"><i class="fas fa-volume-up"></i></button>
+    </div>
+
+    <audio id="musica" loop>
+        <source src="Sebastián Yatra - Tacones Rojos.mp3" type="audio/mpeg">
+    </audio>
+
+    <script src="script.js"></script>
+</body>
+</html>
